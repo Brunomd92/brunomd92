@@ -1,8 +1,10 @@
 # Olá, eu sou o Bruno 👋
 
-Trabalho na fronteira entre contabilidade e dados. Comecei minha trajetória em ciências contábeis, mas ao longo do caminho descobri que meu maior interesse não é fechar números, é entender o que eles estão dizendo sobre o negócio.
-
-Atuei no Sicredi por mais de 10 anos, em 2023, criei o papel de **Analista Contábil SR - Agente de Dados** dentro da área, uma posição que não existia antes e que hoje é referência interna em analytics aplicado ao contábil. Meu foco principal é resolver problema de negócios com inteligência de negócios.
+Analista de dados com 10 anos de atuação na contabilidade do Sicredi, dos quais 7 trabalhando com SQL, Power BI,
+Databricks e automação aplicados a crédito consignado e processos contábeis. Em 2023 criei a função de Agente de
+Dados na área contábil e passei a conduzir a frente de dados de uma Gerência com mais de 60 pessoas, onde
+entreguei mais de 30 produtos de dados como dashboards, automações, reportes e estudos analíticos para
+operação, gestão, diretoria e cooperativas
 
 ## O que eu faço
 
