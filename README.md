@@ -6,25 +6,6 @@ Dados na área contábil e passei a conduzir a frente de dados de uma Gerência 
 entreguei mais de 30 produtos de dados como dashboards, automações, reportes e estudos analíticos para
 operação, gestão, diretoria e cooperativas
 
-## O que eu faço
-
-- Estruturo soluções analíticas que organizam dados críticos e dão clareza pra gestão de performance
-- Trabalho de ponta a ponta: da regra de negócio até o reporte executivo pra diretoria
-- Já treinei mais de 100 colegas em SQL, Databricks e Power BI
-- Ajudei a reduzir em 80% as pendências de conciliação no crédito consignado
-- Construi soluções para processos contábeis que ecomizaram em média 4h por processo
-
-## O que estou aprendendo agora
-
-Estou me aprofundando em Modelagem Estatística e Preditiva, pra fortalecer a base analítica que já tenho em SQL e Power BI. O objetivo é caminhar cada vez mais em direção à ciência de dados aplicada a négoico.
-
-## Projetos em destaque
-
-| Projeto | Descrição |
-|---|---|
-| 🔗 [Reporte automatizado de pendências contábeis](https://github.com/Brunomd92/case-reporte-pendencias-credito) | Pipeline SQL → Python → HTML que reduziu em ~70% as pendências acima de 30 dias de um produto de crédito de alto volume |
-| 🔗 [Análise de carteira e concessões de crédito](https://github.com/Brunomd92/credito_concessao) | Modelagem em camadas (DuckDB + Power BI) sobre dados do Doc3040/Bacen, com análise de safra, indicadores de inadimplência (ever30/60/90) e comprometimento de renda para apoiar política de crédito |
-
 ## Stack
 
 **Dados e análise**
