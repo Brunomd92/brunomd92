@@ -29,20 +29,5 @@ Minhas principais competências técnicas:
 
 >> Crédito, conciliação contábil, DRE e indicadores financeiros
 
-## Stack
-
-**Dados e análise**
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SAS](https://img.shields.io/badge/SAS-004E89?style=flat)
-
-**Produtividade**
-![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-D83B01?style=flat&logo=microsoft&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
-
-## Vamos conversar
-
 📎 [LinkedIn - Bruno Medeiros Dornelles](https://www.linkedin.com/in/brunomdornelles/)
 
