@@ -17,17 +17,17 @@ Ofereço a combinação de conhecimento de crédito, finanças e análise de dad
 
 Minhas principais competências técnicas:
 
->> SQL avançado e Python
+• SQL avançado e Python
 
->> Databricks, PySpark e Data Lake na AWS 
+• Databricks, PySpark e Data Lake na AWS 
 
->> Power BI (DAX, Power Query) e dashboards executivos 
+• Power BI (DAX, Power Query) e dashboards executivos 
 
->> Estatística aplicada
+• Estatística aplicada
 
->> Automação de reportes e processos (SAS, Excel e VBA) 
+• Automação de reportes e processos (SAS, Excel e VBA) 
 
->> Crédito, conciliação contábil, DRE e indicadores financeiros
+• Crédito, conciliação contábil, DRE e indicadores financeiros
 
 📎 [LinkedIn - Bruno Medeiros Dornelles](https://www.linkedin.com/in/brunomdornelles/)
 
